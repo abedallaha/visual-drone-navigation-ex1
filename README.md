@@ -305,37 +305,4 @@ docs/presentation_notes.md
 
 It contains a short explanation for the class presentation: dataset choice, method, assumption, platform selection, and experiment results.
 
----
 
-## GitHub submission checklist
-
-Before submitting:
-
-```bash
-python -m visual_nav.cli run-air3-srt --out-dir outputs/final_results
-```
-
-Check that these files exist:
-
-- `README.md`
-- `docs/literature_review.md`
-- `docs/algorithm_design.md`
-- `docs/presentation_notes.md`
-- `scripts/run_srt_only_experiments.sh`
-- `outputs/final_results/metrics_summary.csv`
-- KML files and PNG plots in `outputs/final_results/`
-
-Then create the GitHub repository:
-
-```bash
-git init
-git add README.md requirements.txt pyproject.toml data docs scripts src outputs/final_results
-git commit -m "Add DJI Air 3 optical navigation assignment solution"
-gh repo create visual-drone-navigation-ex1 --public --source=. --remote=origin --push
-```
-
-If Git refuses to add outputs because of `.gitignore`, use:
-
-```bash
-git add -f outputs/final_results
-```
