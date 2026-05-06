@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visual-drone-navigation-ex1"
+version = "1.0.0"
+description = "DJI Air 3 optical navigation and video-center ground projection assignment"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "opencv-python>=4.8",
+  "tqdm>=4.66",
+  "pytest>=8.0",
+]
+
+[project.scripts]
+visual-nav = "visual_nav.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
